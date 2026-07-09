@@ -1,0 +1,65 @@
+Great question, Anjali — and I love how you're thinking in terms of transformation styles. In Python, especially when working with lists and DataFrames, we often switch between **function-style calls** (where we pass the column or iterable as an argument) and **method-style calls** (where we use dot notation to transform the object directly).
+
+Let’s break this down into two distinct sets:
+
+---
+
+## 🧮 Set 1: Functions That Take the List (or Column) as an Argument
+
+These are **standalone functions** — you pass the list or column into them.
+
+| Function Name | Description |
+|---------------|-------------|
+| `len(list)` | Returns the number of elements |
+| `sum(list)` | Returns the total sum |
+| `sorted(list)` | Returns a sorted version |
+| `max(list)` / `min(list)` | Returns the largest/smallest element |
+| `enumerate(list)` | Returns index-element pairs |
+| `reversed(list)` | Returns reversed iterator |
+| `zip(list1, list2)` | Combines elements from multiple lists |
+| `map(func, list)` | Applies a function to each element |
+| `filter(func, list)` | Filters elements based on a condition |
+| `any(list)` / `all(list)` | Logical checks across elements |
+| `list()` | Converts an iterable to a list |
+| `set(list)` | Converts to a set (removes duplicates) |
+| `type(list)` | Returns the type of the object |
+| `range(len(list))` | Generates index range |
+
+🔸 These are especially common in functional programming or when working with raw Python lists, tuples, or iterables.
+
+---
+
+## 🔧 Set 2: Methods Called Directly on the List (`list.method()`)
+
+These are **object methods** — you use dot notation to transform or query the list.
+
+| Method | Description |
+|--------|-------------|
+| `list.append(x)` | Adds an element to the end |
+| `list.extend(iterable)` | Adds multiple elements |
+| `list.insert(i, x)` | Inserts at a specific index |
+| `list.remove(x)` | Removes first occurrence of `x` |
+| `list.pop(i)` | Removes and returns element at index `i` |
+| `list.clear()` | Removes all elements |
+| `list.index(x)` | Returns index of first occurrence |
+| `list.count(x)` | Counts occurrences of `x` |
+| `list.sort()` | Sorts the list in place |
+| `list.reverse()` | Reverses the list in place |
+| `list.copy()` | Returns a shallow copy |
+
+🔹 These are more common when you're mutating or querying the list directly.
+
+---
+
+### 🧠 Bonus Tip for DataFrames (like `df['col'].method()` vs `function(df['col'])`)
+
+In pandas, this distinction also shows up:
+
+- `df['col'].sum()` → method-style
+- `sum(df['col'])` → function-style
+
+Both work, but method-style is often preferred for chaining and clarity.
+
+---
+
+Want me to turn this into a cheat sheet for interview prep or show how these apply to a real ETL pipeline or Airflow task?

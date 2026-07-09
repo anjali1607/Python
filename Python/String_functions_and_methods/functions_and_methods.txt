@@ -1,0 +1,66 @@
+## 🧠 Mnemonics for **String Functions**  
+> You pass the string into them: `func("text")`
+
+### 🎯 Mnemonic: **FLOWS-JET CRL**  
+Each letter stands for a function or module-based tool.
+
+| Letter | Function               | Meaning / Cue                        |
+|--------|------------------------|--------------------------------------|
+| **F**  | `format()`             | **Fill the blanks**                  |
+| **L**  | `len()`                | **Length lens**                      |
+| **O**  | `ord()`                | **Ordinal code**                     |
+| **S**  | `sorted()`             | **Sort the string**                  |
+
+| **J**  | `json.loads()`         | **JSON decode**                      |
+| **E**  | `json.dumps()`         | **Encode to JSON**                   |
+| **T**  | `type()`               | **Tag the type**                     |
+
+| **C**  | `chr()`                | **Character from code**              |
+| **R**  | `re.sub()`             | **Regex replace**                    |
+| **E**  | `eval()`               | **What’s the result?**               |
+| **L**  | `str()`                | **Literal string conversion**        |
+
+> 🧠 **FLOWS-JET CRL** = Imagine a jet engine flowing through string logic — formatting, sorting, encoding, and decoding at high speed.
+
+---
+## 🔧 Mnemonics for **String Methods**  
+> Called with dot notation: `"text".method()`
+
+### 🎯 Mnemonic: **SLICER-TACOS**  
+Each letter stands for a method category or action.
+
+| Letter | Method(s)              | Meaning / Cue                        |
+|--------|------------------------|--------------------------------------|
+| **S**  | `.strip()`, `.split()` | **Slice and clean**                  |
+| **L**  | `.lower()`             | **Lower the tone**                   |
+| **I**  | `.isalpha()`, `.isdigit()`, `.isalnum()`, `.isspace()` | **Is it valid?**              |
+| **C**  | `.capitalize()`, `.count()` | **Cap it or count it**         |
+| **E**  | `.endswith()`          | **End check**                        |
+| **R**  | `.replace()`, `.rfind()`, `.rindex()` | **Replace or reverse search** |
+
+| **T**  | `.title()`             | **Title case**                       |
+| **A**  | `.upper()`             | **All caps**                         |
+| **C**  | `.center()`, `.zfill()`| **Center or pad**                    |
+| **O**  | `.swapcase()`          | **Opposite case**                    |
+| **S**  | `.startswith()`        | **Start check**                      |
+
+> 🧠 **SLICER-TACOS** = Think of slicing a taco 🌮 — you’re transforming, validating, and formatting your string bite by bite.
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Would you like me to turn these into flashcards or a quiz-style drill next? Or maybe build a visual mnemonic tree with tacos and jets to lock it in even deeper?
